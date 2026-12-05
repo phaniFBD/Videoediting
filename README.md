@@ -1,0 +1,17 @@
+# Videoediting
+Collection of AI video-editing repos:
+- 01 [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
+- 02 [openai/whisper](https://github.com/openai/whisper)
+- 03 [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
+- 04 [ychol-kr/claude-ffmpeg-skill](https://github.com/ychol-kr/claude-ffmpeg-skill)
+- 05 [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor)
+- 06 [agricidaniel/claude-shorts](https://github.com/agricidaniel/claude-shorts)
+- 07 [cloudai-x/threejs-skills](https://github.com/cloudai-x/threejs-skills)
+- 08 [impertio-studio/threejs-claude-skill-package](https://github.com/impertio-studio/threejs-claude-skill-package)
+- 09 [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills)
+- 10 [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics)
+- 11 [mattypark/Motion-graphics-skill](https://github.com/mattypark/Motion-graphics-skill)
+- 12 [LPengYang/MotionClone](https://github.com/LPengYang/MotionClone)
+- 13 [Bujiazi/MotionClone](https://github.com/Bujiazi/MotionClone)
+- 14 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
+- 15 [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills)
